@@ -1,0 +1,17 @@
+[package]
+name = "giffer-q4"
+version = "0.1.0"
+edition = "2021"
+description = "Shrink GIF/MP4 files below a target size with a friendly TUI"
+license = "MIT"
+
+[dependencies]
+ratatui = "0.29"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+dirs = "6"
+
+[profile.release]
+lto = true
+strip = true
